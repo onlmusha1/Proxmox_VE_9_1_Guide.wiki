@@ -1,0 +1,15 @@
+# Proxmox VE 9.1 Installation Guide – Home  
+*(Quick‑start: ① Prepare USB ➜ ② Boot ➜ ③ Install via GUI ➜ ④ Access web console)*  
+
+---
+
+## 📚 Table of Contents
+
+| Section | What you’ll learn |
+|---------|-------------------|
+| **Preparing Installation Media** | [How to download, verify, and make the bootable USB.](https://github.com/onlmusha1/Proxmox_VE_9_1_Guide/wiki/Proxmox%E2%80%AFVE%C2%A09.1-Installation-Guide-%E2%80%93-Creating-Bootable-Media) |
+| **Booting from USB** | Set up BIOS/UEFI and start the installer. |
+| **Walking Through the GUI Installer** | Step‑by‑step walkthrough of the on‑screen prompts. |
+| **Post‑Installation: Accessing the Management Interface** | Log into the web console and confirm your node is ready. |
+
+> 👉 *Need screenshots? Click any section title to dive deeper.*
