@@ -65,7 +65,11 @@ Press **Next** when done.
 | **Gateway** | This is the 'Gateway IP' previously mentioned, lookup your routers guide to find this. | • This value comes directly from your network you will have to look it up. <br>• However most home networks default to '192.168.0.1'  |
 | **DNS Server** | Name server for hostname resolution. | • You can specify any DNS server, I have several listed and their pros/cons <br>• Cloudflare: `1.1.1.1` fast, private, secure <br>• Google: `8.8.8.8` fastest, sells data <br>• Quad9: `9.9.9.9` blocks known malicious domains (secure but could cause issues)  <br>• Or your local DNS if you have one. |
 
-*Tip:* If unsure, log into your router to find the subnet mask and gateway; pick an IP that’s free in that range.
+*Tip:* If unsure, log into your router to find the subnet mask and gateway; pick an IP that’s free in that range. <br><br>
+Here is an example of my network configuration for this guide, as you can see my gateway IP is 192.168.20.1 because I have the network segmented to the 'dot 20' network. I also have an IP Range of 192.168.20.1-192.168.20.254, this is determined by my 'Subnet Mask'. The subnet mask will determine how many devices can be within my network, the most common and *typically* default subnet mask is '255.255.255.0' or sometimes known by it's CIDR notation of '/24' which allows a maximum of 254 'hosts' or network devices to be connected at a time.<br><br>The 'Gateway IP' is 192.168.20.1 and is reserved as an address in which to route all network traffic. As you can see I have a 'DHCP Range' as well which specifies the IP range DHCP can assign devices to. I did this to ensure I could easily tell which devices joined automatically (using DHCP) versus which devices I have specified manually. *Typically* this range will span the entirety of the subnet mask. Devices under the 192.168.20.100 range were put there by myself manually, while devices that are above this range have been given an IP address automatically by DHCP or 'Dynamic Host Configuration Protocol'. This is how phones or devices automatically join a network when connecting to WiFi or being plugged into an ethernet port.
+
+<img width="374" height="976" alt="image" src="https://github.com/user-attachments/assets/e0c6a545-96a6-4b32-a052-5e25a4774016" />
+
 
 After filling these details, click **Next** to finish the installation.
 
