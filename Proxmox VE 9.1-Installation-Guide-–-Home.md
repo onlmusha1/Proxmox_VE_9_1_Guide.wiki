@@ -1,1 +1,0 @@
-This guide is meant to roughly explain only the options for the Proxmox VE 9.1 GUI installation, this guide will be a simple break down on how to prepare a USB, install the OS, and then finally access the management interface.
