@@ -4,13 +4,13 @@
 
 ---
 
-## 1️⃣ Download the ISO  
+## Download the ISO  
 - Visit the **official Proxmox download page**: <https://www.proxmox.com/en/downloads/proxmox-virtual-environment>  
 - Grab **Proxmox VE 9.1** directly: <https://enterprise.proxmox.com/iso/proxmox-ve_9.1-1.iso>
 
 ---
 
-## 2️⃣ Verify the Checksum  
+## Verify the Checksum  
 ```bash
 sha256sum proxmox-ve_9.1-1.iso
 ```
@@ -18,7 +18,7 @@ sha256sum proxmox-ve_9.1-1.iso
 
 ---
 
-## 3️⃣ Create a Bootable USB Stick  
+## Create a Bootable USB Stick  
 
 - **Tool**: This guide uses *Rufus* (most reliable).  
 - Note: Proxmox VE ISO is **not compatible with UNetbootin**.  
@@ -38,7 +38,7 @@ sha256sum proxmox-ve_9.1-1.iso
 
 ---
 
-## 4️⃣ Boot from USB & Enter BIOS/UEFI  
+## Boot from USB & Enter BIOS/UEFI  
 
 - Plug the USB device directly into the machine you are installing Proxmox on, there have been issues when using KVM devices.
 - Power on the target machine and press the key that opens BIOS/UEFI (`Del`, `F2`, `Esc`, or `F12` – check your motherboard manual).  
