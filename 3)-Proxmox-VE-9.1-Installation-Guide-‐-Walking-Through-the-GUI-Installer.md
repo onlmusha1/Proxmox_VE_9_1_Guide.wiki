@@ -4,7 +4,7 @@
 
 ---
 
-## 1️⃣ Welcome Screen
+## Welcome Screen
 | What to do | How |
 |------------|-----|
 | **Select “Install Proxmox VE (Graphical)”** | Click the first option on the welcome screen. |
@@ -12,7 +12,7 @@
 
 ---
 
-## 2️⃣ Selecting the Hard Disk  
+## Selecting the Hard Disk  
 The installer will ask where you want to install Proxmox.
 
 ### Single drive
@@ -36,7 +36,7 @@ After configuring, click **Next**.
 
 ---
 
-## 3️⃣ Selecting the Time Zone  
+## Selecting the Time Zone  
 You’ll be prompted for:
 
 - **Country**
@@ -47,7 +47,7 @@ Use your mouse/keyboard to pick the correct options and press **Next**.
 
 ---
 
-## 4️⃣ Administrator Password & E‑Mail Address  
+## Administrator Password & E‑Mail Address  
 - Create a strong root password – you’ll need it later.  
 - Enter an e‑mail address; Proxmox will send notifications here (no personal data is stored).
 
@@ -55,7 +55,7 @@ Press **Next** when done.
 
 ---
 
-## 5️⃣ Management Network Configuration  
+## Management Network Configuration  
 
 | Item | Purpose | Recommendation |
 |------|---------|----------------|
