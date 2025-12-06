@@ -1,4 +1,4 @@
-# Proxmox VE 9.1 – Post‑Installation Steps  
+# Proxmox VE 9.1 Installation Guide ‐ Post‑Installation Steps
 *(Everything you need to get your first VM up and running.)*
 
 ---
